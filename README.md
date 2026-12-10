@@ -10,7 +10,7 @@ What I spend most of my time on:
 
 Before Lulo I led a team at Globant on British Airways' post-booking services. Before that I freelanced for US clients on payments (Stripe), scheduling and integrations.
 
-Outside work I run my own agentic setup at home: an orchestrator hands coding tasks to agents in a sandbox, and I review and approve from my phone. I use it to build my own projects.
+Outside work I run my own agentic setup at home: an orchestrator hands coding tasks to agents in a sandbox, and I review and approve from my laptop or phone. I use it to build my own projects.
 
 Most of my work is in private repos. What you see here is mostly from when I was learning, in 2022 and 2023.
 
