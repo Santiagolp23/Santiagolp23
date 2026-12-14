@@ -12,7 +12,11 @@ Before Lulo I led a team at Globant on British Airways' post-booking services. B
 
 Outside work I run my own agentic setup at home: an orchestrator hands coding tasks to agents in a sandbox, and I review and approve from my laptop or phone. I use it to build my own projects.
 
-Most of my work is in private repos. What you see here is mostly from when I was learning, in 2022 and 2023.
+## What I'm building
+
+- **[bed-ble](https://github.com/Santiagolp23/bed-ble):** an Android app that controls my adjustable bed over Bluetooth. AI coding agents built most of it, working from specs, with automated checks, a review agent and my approval at each step. The README shows how.
+
+Most of my professional work is in private repos. The older public repos are from when I was learning, in 2022 and 2023.
 
 I'm open to project work with teams that want to get more out of AI coding agents. English and Spanish.
 
